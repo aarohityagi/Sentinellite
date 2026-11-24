@@ -1,0 +1,7 @@
+timestamp,username,source_ip,event_type,result,message
+2026-03-14T17:00:00Z,judy,192.0.2.70,login_success,success,SYNTHETIC demo row - normal login
+2026-03-14T17:05:12Z,judy,192.0.2.70,logout,success,SYNTHETIC demo row - logout event (unrecognised type kept as-is)
+2026-03-14 17:30:00,mallory,192.0.2.80,login_failure,failure,SYNTHETIC demo row - naive timestamp interpreted in the assumed time zone (default UTC)
+2026-03-14T17:31:00Z,mallory,999.999.1.1,login_failure,failure,SYNTHETIC demo row - invalid IP so the record is rejected
+2026-03-14T17:45:00Z,niaj,192.0.2.81,login_success
+2026-03-14T18:00:00Z,oscar,192.0.2.82,login_success,success,SYNTHETIC demo row - normal login

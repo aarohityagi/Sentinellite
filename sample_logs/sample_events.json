@@ -1,0 +1,12 @@
+{
+  "_notice": "SYNTHETIC DEMONSTRATION DATA - fabricated for SentinelLite. No real users, IPs or credentials.",
+  "events": [
+    {"timestamp": "2026-03-14T14:02:11Z", "username": "erin", "source_ip": "192.0.2.50", "event_type": "login_success", "result": "success", "message": "Web console login"},
+    {"timestamp": "2026-03-14T14:10:45+00:00", "username": "frank", "source_ip": "192.0.2.51", "event_type": "login_failure", "result": "failure", "message": "Bad password"},
+    {"timestamp": "2026-03-14T19:55:30+05:30", "username": "erin", "source_ip": "192.0.2.50", "event_type": "login_success", "result": "success", "message": "Timestamp carries +05:30 offset; stored as 14:25:30 UTC"},
+    {"timestamp": 1773500400, "username": "grace", "source_ip": "2001:db8::25", "event_type": "login", "result": "success", "message": "Epoch timestamp and IPv6 documentation address"},
+    {"timestamp": "2026-03-14T15:20:00Z", "event_type": "system_error", "result": "error", "message": "Backup job failed (no user or IP applies)"},
+    {"username": "heidi", "source_ip": "192.0.2.60", "event_type": "login_success", "result": "success", "message": "Record with NO timestamp - will be rejected, not guessed"},
+    {"timestamp": "2026-03-14T16:00:00Z", "username": "ivan", "source_ip": "192.0.2.61", "event_type": "login_success", "result": "success", "message": "Normal record"}
+  ]
+}

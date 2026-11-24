@@ -1,0 +1,24 @@
+# SYNTHETIC DEMONSTRATION DATA - fabricated for SentinelLite. No real users, hosts, IPs or credentials.
+# Format: rsyslog/ISO timestamp, host, process[pid]: message. All times are UTC (+00:00).
+# IPs use the documentation ranges reserved by RFC 5737 (192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24).
+2026-03-14T09:00:12.000000+00:00 demo-srv01 sshd[1001]: Accepted publickey for alice from 198.51.100.10 port 50122 ssh2
+2026-03-14T09:05:40.000000+00:00 demo-srv01 sshd[1002]: Accepted password for bob from 198.51.100.22 port 50877 ssh2
+2026-03-14T09:03:15.000000+00:00 demo-srv01 sshd[1003]: Accepted publickey for dave from 198.51.100.40 port 51004 ssh2
+2026-03-14T09:20:03.000000+00:00 demo-srv01 sshd[1010]: Failed password for carol from 198.51.100.31 port 40110 ssh2
+2026-03-14T09:20:19.000000+00:00 demo-srv01 sshd[1010]: Failed password for carol from 198.51.100.31 port 40112 ssh2
+2026-03-14T09:21:05.000000+00:00 demo-srv01 sshd[1011]: Accepted password for carol from 198.51.100.31 port 40120 ssh2
+2026-03-14T10:15:00.000000+00:00 demo-srv01 sshd[1100]: Failed password for admin from 203.0.113.45 port 4001 ssh2
+2026-03-14T10:15:25.000000+00:00 demo-srv01 sshd[1101]: Failed password for admin from 203.0.113.45 port 4002 ssh2
+2026-03-14T10:15:50.000000+00:00 demo-srv01 sshd[1102]: Failed password for admin from 203.0.113.45 port 4003 ssh2
+2026-03-14T10:16:15.000000+00:00 demo-srv01 sshd[1103]: Failed password for admin from 203.0.113.45 port 4004 ssh2
+2026-03-14T10:16:40.000000+00:00 demo-srv01 sshd[1104]: Failed password for admin from 203.0.113.45 port 4005 ssh2
+2026-03-14T10:19:10.000000+00:00 demo-srv01 sshd[1105]: Accepted password for admin from 203.0.113.45 port 4006 ssh2
+this line is corrupted and does not follow any supported log format ###
+2026-03-14T11:00:05.000000+00:00 demo-srv01 systemd[1]: ERROR: unit nginx.service entered failed state
+2026-03-14T11:00:50.000000+00:00 demo-srv01 kernel: ERROR: I/O error on device sda1, sector 4096
+2026-03-14T11:01:30.000000+00:00 demo-srv01 kernel: ERROR: I/O error on device sda1, sector 4104
+2026-03-14T11:02:10.000000+00:00 demo-srv01 systemd[1]: ERROR: unit nginx.service entered failed state
+2026-03-14T11:02:55.000000+00:00 demo-srv01 kernel: ERROR: I/O error on device sda1, sector 4112
+2026-03-14T11:03:40.000000+00:00 demo-srv01 systemd[1]: ERROR: unit nginx.service entered failed state
+2026-03-14T12:30:00.000000+00:00 demo-srv01 sshd[1200]: Accepted publickey for alice from 198.51.100.10 port 50990 ssh2
+2026-03-14T13:10:22.000000+00:00 demo-srv01 CRON[1300]: pam_unix(cron:session): session opened for user root

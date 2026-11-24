@@ -1,0 +1,16 @@
+# SentinelLite dependencies.
+# pandas and pytest are pinned to the versions the 127-test suite actually ran against.
+# streamlit could NOT be installed in the build sandbox, so it is a range, not a verified pin.
+# If pip reports a pandas/streamlit conflict on your machine, change pandas to 'pandas>=2.2' (nothing in the code needs pandas 3).
+#
+# TESTED (pytest suite, 127 tests): Python 3.13.18, pandas 3.0.5, pytest 9.1.1, SQLite 3.53.
+# NOT TESTED by the author of this file: the Streamlit UI against a real Streamlit install
+# (it could not be installed in the build sandbox). Because a hard Streamlit pin would be a guess,
+# ranges are used so pip can resolve a mutually compatible set. After your first successful run:
+#
+#     pip freeze > requirements-lock.txt
+#
+# and use that file for repeatable / offline installs (see README "Offline installation").
+streamlit>=1.40
+pandas==3.0.5
+pytest==9.1.1
