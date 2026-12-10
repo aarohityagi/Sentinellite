@@ -32,13 +32,6 @@ python -m pytest
 streamlit run app.py --server.address 127.0.0.1
 ```
 
-### 2-minute smoke test (do this before presenting)
-1. `run_tests_windows.bat` -> expect `127 passed`.
-2. `run_windows.bat`, open http://127.0.0.1:8501 -> dark dashboard, empty state on Overview.
-3. Click **Load demonstration dataset** (sidebar) -> Overview shows 30 events, 9 failed-auth events, 6 alerts, 4 rejected records.
-4. **Audit Integrity** -> *Verify audit chain* -> VALID (9 records). Run the *tamper demonstration*.
-5. If a page shows an error, note which one, and see Troubleshooting.
-
 ## Offline installation (authorised air-gapped environments)
 On a **connected machine with the same OS, CPU architecture and Python minor version** as the target:
 ```bat
